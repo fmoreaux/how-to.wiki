@@ -111,7 +111,8 @@ su - # switch user - e.g. su – www-cms4
 ``` 
 
 ### history > see time stamps 
-# e.g. 986  11/03/10 04:31:36 memcached-tool  10.10.28.22:11211 stats
+
+e.g. 986  11/03/10 04:31:36 memcached-tool  10.10.28.22:11211 stats
 
 ```bash
 HISTTIMEFORMAT="%d/%m/%y %T " #OR: $ echo 'export HISTTIMEFORMAT="%d/%m/%y %T "' >> ~/.bash_profile
