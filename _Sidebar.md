@@ -1,3 +1,3 @@
 _Sidebar
 
-linux command
+[linux command](https://github.com/fmoreaux/how-to/wiki/Linux) 
