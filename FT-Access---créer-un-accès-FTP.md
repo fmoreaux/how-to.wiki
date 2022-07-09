@@ -10,6 +10,6 @@ pure-pw passwd <username> #réinitialiser le mot de passe
 ```
 ### resources
 
-https://linuxpedia.fr/doku.php/yast/serveur_pure_ftpd
-https://linux.die.net/man/8/pure-pw
-https://linux.die.net/man/1/chown
+- <https://linuxpedia.fr/doku.php/yast/serveur_pure_ftpd>
+- <https://linux.die.net/man/8/pure-pw>
+- <https://linux.die.net/man/1/chown>
